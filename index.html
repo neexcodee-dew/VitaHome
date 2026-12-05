@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vita Home - Shërbime shëndetësore dhe përkujdesje profesionale në shtëpi në Preshevë dhe Bujanoc.">
+    <meta name="theme-color" content="#123c56">
+    <title>Vita Home | Përkujdesje Profesionale në Shtëpi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/logo/logo1.png" type="image/png">
+</head>
+<body>
+
+    <!-- BANERI I KRYESUAR -->
+    <div class="top-banner">
+        <p>
+            <i class="fas fa-phone-alt" aria-hidden="true"></i> Rezervo vizitë tani:
+            <strong>+381 63 8336 323</strong>
+            <span class="divider">|</span>
+            <i class="fas fa-clock" aria-hidden="true"></i> Në dispozicion 24/7
+        </p>
+    </div>
+
+    <!-- NAVIGIMI -->
+    <header>
+        <div class="container nav-container">
+            <a href="#home" class="logo" aria-label="Vita Home - Kryefaqja">
+                <img src="assets/img/logo/logo1.png" alt="Vita Home Logo" width="50" height="50">
+                <span class="logo-text">Vita Home</span>
+            </a>
+            <nav aria-label="Navigimi kryesor">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Kryefaqja</a></li>
+                    <li><a href="#services">Shërbimet</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#about">Rreth Nesh</a></li>
+                    <li><a href="#contact" class="btn-nav">Kontakto</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" type="button" aria-label="Hap menunë" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEKSIONI HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">
+                    <i class="fas fa-shield-heart" aria-hidden="true"></i> Përkujdesje e Certifikuar
+                </span>
+                <h1>Shërbime Shëndetësore në Shtëpinë Tuaj</h1>
+                <p>Vizita nga mjekë dhe infermierë, përkujdesje profesionale dhe kujdes maksimal për shëndetin tuaj në Preshevë dhe Bujanoc.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-calendar-check" aria-hidden="true"></i> Rezervo Vizitë
+                    </a>
+                    <a href="#services" class="btn-secondary">Shiko Shërbimet</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>500+</strong>
+                        <span>Pacientë të kënaqur</span>
+                    </div>
+                    <div class="stat">
+                        <strong>24/7</strong>
+                        <span>Disponueshmëri</span>
+                    </div>
+                    <div class="stat">
+                        <strong>10+</strong>
+                        <span>Profesionistë</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="hero-image-inner">
+                    <img src="assets/img/sherbimet/1.jpg" alt="Infermiere duke ndihmuar pacientin në shtëpi">
+                </div>
+                <div class="floating-badge badge-bottom">
+                    <i class="fas fa-heartbeat" aria-hidden="true"></i>
+                    <div>
+                        <strong>Kujdes në Shtëpi</strong>
+                        <span>Preshevë & Bujanoc</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEKSIONI I VIDEOS (VETËM VIDEO) -->
+    <section class="video-ad-banner">
+        <div class="video-ad-bg">
+            <video id="bgVideo" autoplay muted loop playsinline preload="metadata">
+                <source src="assets/img/video/3.mp4" type="video/mp4">
+            </video>
+        </div>
+        <button id="unmuteBtn" class="unmute-btn" type="button" aria-label="Ndez zërin e videos">
+            <i class="fas fa-volume-mute"></i>
+        </button>
+    </section>
+
+    <!-- SEKSIONI I SHËRBIMEVE -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Çfarë ofrojmë</span>
+                <h2 class="section-title">Shërbimet Tona</h2>
+                <p class="section-subtitle">Përkujdesje profesionale e përshtatur për nevojat tuaja</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-user-md" aria-hidden="true"></i></div>
+                    <h3>Vizita Mjekësore</h3>
+                    <p>Kontrolla të rregullta dhe konsulta mjekësore direkt në shtëpinë tuaj.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-syringe" aria-hidden="true"></i></div>
+                    <h3>Infermieria</h3>
+                    <p>Administrim terapie, injeksione dhe kujdes infermieror profesional.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-heartbeat" aria-hidden="true"></i></div>
+                    <h3>Përkujdesje për të Moshuarit</h3>
+                    <p>Ndihmë dhe mbështetje e vazhdueshme për të moshuarit dhe personat me nevoja të veçanta.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+                    <h3>Shërbim 24/7</h3>
+                    <p>Jemi të disponueshëm në çdo kohë për urgjencat tuaja shëndetësore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEKSIONI I GALERISË -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Galeria</span>
+                <h2 class="section-title">Shërbimet në Praktikë</h2>
+                <p class="section-subtitle">Një vështrim i shpejtë në punën tonë të përditshme</p>
+            </div>
+            <div class="services-with-images">
+                
+                <div class="service-item">
+                    <div class="service-item-image">
+                        <div class="img-wrapper"><img src="assets/img/sherbimet/1.jpg" alt="Vizita Mjekësore në shtëpi" loading="lazy"></div>
+                        <span class="service-overlay"><i class="fas fa-search-plus" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="service-item-content">
+                        <h3>Vizita Mjekësore</h3>
+                        <p>Kontrolla të rregullta dhe konsulta mjekësore direkt në shtëpinë tuaj.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-item-image">
+                        <div class="img-wrapper"><img src="assets/img/sherbimet/2.jpg" alt="Infermieria dhe administrimi i terapisë" loading="lazy"></div>
+                        <span class="service-overlay"><i class="fas fa-search-plus" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="service-item-content">
+                        <h3>Infermieria</h3>
+                        <p>Administrim terapie, injeksione dhe kujdes infermieror profesional.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-item-image">
+                        <div class="img-wrapper"><img src="assets/img/sherbimet/3.jpg" alt="Përkujdesje për të moshuarit" loading="lazy"></div>
+                        <span class="service-overlay"><i class="fas fa-search-plus" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="service-item-content">
+                        <h3>Përkujdesje për të Moshuarit</h3>
+                        <p>Ndihmë dhe mbështetje e vazhdueshme për të moshuarit.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-item-image">
+                        <div class="img-wrapper"><img src="assets/img/sherbimet/4.jpg" alt="Terapia intravaskulare në shtëpi" loading="lazy"></div>
+                        <span class="service-overlay"><i class="fas fa-search-plus" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="service-item-content">
+                        <h3>Terapia Intravaskulare</h3>
+                        <p>Aplikim i terapisë në kushte shtëpiake me kujdes maksimal.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-item-image">
+                        <div class="img-wrapper"><img src="assets/img/sherbimet/5.jpg" alt="Matje e tensionit dhe monitorim" loading="lazy"></div>
+                        <span class="service-overlay"><i class="fas fa-search-plus" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="service-item-content">
+                        <h3>Matje &amp; Monitorim</h3>
+                        <p>Matje të tensionit, sheqerit dhe monitorim i vazhdueshëm.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-item-image">
+                        <div class="img-wrapper"><img src="assets/img/sherbimet/6.jpg" alt="Kujdes i veçantë për pacientët" loading="lazy"></div>
+                        <span class="service-overlay"><i class="fas fa-search-plus" aria-hidden="true"></i></span>
+                    </div>
+                    <div class="service-item-content">
+                        <h3>Kujdes i Veçantë</h3>
+                        <p>Përkujdesje individuale sipas nevojave specifike të pacientit.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEKSIONI RRETH NESH -->
+    <section id="about" class="about">
+        <div class="container about-content">
+            <div class="about-image">
+                <img src="assets/img/gallery/1.jpg" alt="Ekipi mjekësor Vita Home" loading="lazy" width="600" height="500">
+                <div class="about-badge">
+                    <i class="fas fa-award" aria-hidden="true"></i>
+                    <div>
+                        <strong>E Certifikuar</strong>
+                        <span>Staf Profesionist</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <span class="section-tag">Rreth Nesh</span>
+                <h2>Pse të Zgjidhni Vita Home?</h2>
+                <p>Ne ofrojmë përkujdesje profesionale me përkushtim dhe dashuri. Ekipi ynë përbëhet nga profesionistë të certifikuar që synojnë të përmirësojnë cilësinë e jetës suaj.</p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Staf i kualifikuar dhe me përvojë</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Orari fleksibël (08:00 - 18:00 dhe urgjencat)</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Trajtim me dinjitet dhe respekt</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Të disponueshëm në Preshevë dhe Bujanoc</li>
+                </ul>
+                <a href="#contact" class="btn-primary">Na Kontakto</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEKSIONI I KONTAKTIT -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Kontakti</span>
+                <h2 class="section-title">Kontaktoni Tani</h2>
+                <p class="section-subtitle">Jemi këtu për t'ju ndihmuar në çdo kohë</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+                        <div><h4>Adresa</h4><p>Preshevë &amp; Bujanoc, Serbia</p></div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                        <div><h4>Telefoni</h4><p><a href="tel:+381638336323">+381 63 8336 323</a></p></div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+                        <div><h4>Orari</h4><p>08:00 - 18:00 (Urgjencat 24/7)</p></div>
+                    </div>
+                    <a href="https://wa.me/381638336323" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> Dërgo Mesazh në WhatsApp
+                    </a>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <input type="text" name="emri" placeholder="Emri dhe Mbiemri" required autocomplete="name">
+                        <input type="email" name="email" placeholder="Email Adresa" required autocomplete="email">
+                    </div>
+                    <input type="tel" name="telefoni" placeholder="Numri i Telefonit" required autocomplete="tel">
+                    
+                    <!-- Fusha e re për shërbimin -->
+                    <select name="sherbimi" required>
+                        <option value="" disabled selected>Zgjidhni Shërbimin...</option>
+                        <option value="Vizita Mjekësore">Vizita Mjekësore</option>
+                        <option value="Infermieria">Infermieria</option>
+                        <option value="Përkujdesje për të Moshuarit">Përkujdesje për të Moshuarit</option>
+                        <option value="Terapia Intravaskulare">Terapia Intravaskulare</option>
+                        <option value="Matje & Monitorim">Matje & Monitorim</option>
+                        <option value="Kujdes i Veçantë">Kujdes i Veçantë</option>
+                        <option value="Tjetër">Tjetër</option>
+                    </select>
+
+                    <textarea name="mesazhi" rows="4" placeholder="Shkruani detaje të tjera ose adresën tuaj..." required></textarea>
+                    
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i> Dërgo Kërkesën
+                    </button>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <img src="assets/img/logo/logo1.png" alt="Vita Home Logo" width="50" height="50" loading="lazy">
+                        <span class="logo-text">Vita Home</span>
+                    </div>
+                    <p>Përkujdesje profesionale shëndetësore në shtëpinë tuaj. Kujdes me dashuri, dinjitet dhe profesionalizëm.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Linqe të Shpejta</h4>
+                    <ul>
+                        <li><a href="#home">Kryefaqja</a></li>
+                        <li><a href="#services">Shërbimet</a></li>
+                        <li><a href="#gallery">Galeria</a></li>
+                        <li><a href="#about">Rreth Nesh</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontakti</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Preshevë &amp; Bujanoc</li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+381638336323">+381 63 8336 323</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Na Ndiqni</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/vitahome.rs" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61585030962983" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                        <a href="https://wa.me/381638336323" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vita Home. Të gjitha të drejtat e rezervuara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Kthehu lart">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pamje e zmadhuar e fotos" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Mbyll"><i class="fas fa-times" aria-hidden="true"></i></button>
+        <button class="lightbox-prev" id="lightboxPrev" type="button" aria-label="Foto e mëparshme"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Foto e zmadhuar" id="lightboxImage">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+        <button class="lightbox-next" id="lightboxNext" type="button" aria-label="Foto tjetër"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+    </div>
+
+        <!-- ========================================== -->
+    <!-- CHATBOT VITA HOME                          -->
+    <!-- ========================================== -->
+    
+    <!-- Butoni për të hapur chat-in -->
+    <button id="chatbotToggle" class="chatbot-toggle" aria-label="Hap bisedën">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <!-- Dritarja e Chatbot -->
+    <div class="chatbot-window" id="chatbotWindow" aria-hidden="true">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <i class="fas fa-user-nurse"></i>
+                <div>
+                    <strong>Asistenca Vita Home</strong>
+                    <span>Zakonisht përgjigjet menjëherë</span>
+                </div>
+            </div>
+            <button id="chatbotClose" class="chatbot-close" aria-label="Mbyll bisedën">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="chatbot-messages" id="chatbotMessages">
+            <!-- Mesazhi i mirëseardhjes -->
+            <div class="chat-message bot-message">
+                Përshëndetje! 👋 Jam asistenti virtual i Vita Home. Si mund t'ju ndihmoj sot?
+            </div>
+            <div class="chat-message bot-message">
+                Mund të zgjidhni një nga opsionet më poshtë ose të shkruani pyetjen tuaj.
+            </div>
+        </div>
+
+        <!-- Opsionet e shpejta -->
+        <div class="chatbot-quick-replies" id="chatbotQuickReplies">
+            <button data-reply="shërbimet">Çfarë shërbime ofroni?</button>
+            <button data-reply="orari">Cili është orari?</button>
+            <button data-reply="rezervim">Si të rezervoj vizitë?</button>
+            <button data-reply="adresa">Ku ndodheni?</button>
+        </div>
+
+        <!-- Inputi për të shkruar -->
+        <form class="chatbot-input-area" id="chatbotForm">
+            <input type="text" id="chatbotInput" placeholder="Shkruani mesazhin tuaj..." autocomplete="off">
+            <button type="submit" aria-label="Dërgo mesazhin">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </form>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
